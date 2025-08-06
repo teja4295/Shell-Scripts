@@ -1,0 +1,14 @@
+      909       1     909      23052  cons0     197609 13:34:16 /usr/bin/bash
+      967     909     967      22720  cons0     197609 13:34:53 /usr/bin/bash
+      970     967     967      21908  cons0     197609 13:34:53 /usr/bin/bash
+      653       1     653      20576  ?         197609 12:24:54 /usr/bin/mintty
+      971     970     967       9176  cons0     197609 13:34:53 /usr/bin/ps
+      654     653     654       7788  pty0      197609 12:24:54 /usr/bin/bash
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1031       1    1031      25292  ?         197609 13:49:12 /usr/bin/mintty
+     1061    1032    1061      24048  pty0      197609 13:51:22 /usr/bin/bash
+      909       1     909      23052  cons0     197609 13:34:16 /usr/bin/bash
+     1032    1031    1032      20800  pty0      197609 13:49:12 /usr/bin/bash
+     1064    1061    1061       8748  pty0      197609 13:51:22 /usr/bin/bash
+     1065    1064    1061       2956  pty0      197609 13:51:22 /usr/bin/ps
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
